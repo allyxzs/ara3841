@@ -1,0 +1,33 @@
+{
+ "n": 3841,
+ "name": "Shortcut Map Planner",
+ "function": "planner of keyboard & shortcuts adaptations with steps, estimated costs and priorities",
+ "palette": "#22d3ee",
+ "layout": "pilltop",
+ "port": 38410,
+ "defaults": [
+  36.0,
+  7.0,
+  250.0,
+  5.0
+ ],
+ "result": [
+  9000.0,
+  5.14,
+  13.89,
+  49.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 110 L56 12 M76 110 L64 12\" stroke=\"#22d3ee\" stroke-width=\"8\"/><path d=\"M60 98 V84 M60 70 V56 M60 42 V28\" stroke=\"#22d3ee\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
