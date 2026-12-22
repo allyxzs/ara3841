@@ -1,0 +1,10 @@
+name: ara3841
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shortcut Map Planner — planner of keyboard & shortcuts adaptations with steps, estimated costs and priorities (ARA 3841, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3841:
+    main: src/main.cr
